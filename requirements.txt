@@ -1,0 +1,22 @@
+# Python 3.11. Compatibility ranges for a fresh run, not the historical environment.
+# Notebook and visualization
+jupyterlab>=4,<5
+ipykernel>=6,<8
+ipython>=8,<10
+matplotlib>=3.7,<4
+seaborn>=0.13,<0.14
+# Tables, numerical methods, clustering and regression
+numpy>=1.26,<2
+pandas>=2.1,<3
+scipy>=1.11,<2
+scikit-learn>=1.4,<1.7
+statsmodels>=0.14,<0.15
+umap-learn>=0.5.6,<0.6
+hdbscan>=0.8.38,<0.9
+# Pretrained encoders, NLI and DistilBERT training
+torch>=2.2,<3
+transformers>=4.41,<5
+sentence-transformers>=3,<4
+sentencepiece>=0.2,<0.3
+protobuf>=4,<6
+tqdm>=4.65,<5
